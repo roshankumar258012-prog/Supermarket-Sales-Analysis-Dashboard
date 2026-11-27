@@ -1,4 +1,5 @@
 # 🛒 Blinkit Grocery Sales Analysis Dashboard (Excel)
+**Student:** [Roshan]  |  **Tool used:** [Excel]
 
 # 📌 Project Overview
 
